@@ -20,7 +20,8 @@ More about me and what I'm looking for in my [OpenToWork](https://lnkd.in/p/gjm6
 Short entries live here inline. Longer writeups get their own file in [`/logs`](./logs) and are linked below. Anything that isn't tech-ish lives in [`/multitudes`](./multitudes/) (because we all contain them) and are linked as appropriate.
 
 **Nov 2026**
-- **[Nov 22]** Another repo, [tcm-soc](https://github.com/kramer-sb/tcm-soc), where I'll add notes as I go through the TCM SOC 101 course again. It's rather slim now, but I will add to it daily if I can. This repo will hold SOC 202 notes as well, which I'll get around to in good time. 
+- **[Nov 23]** New repo, [network-plus-notes](https://github.com/kramer-sb/network-plus-notes), with notes on Network+ prep.  
+- **[Nov 22]** New repo, [tcm-soc](https://github.com/kramer-sb/tcm-soc), where I'll add notes as I go through the TCM SOC 101 course again. It's rather slim now, but I will add to it daily if I can. This repo will hold SOC 202 notes as well, which I'll get around to in good time. 
 - **[Nov 18]** [Specializing in Linux](./logs/2026-11-18-specializing-in-linux.md) - Ongoing writeup
 - **[Nov 11]** Working through SANS & ACTNow Ed Veterans Day CTF. It is the Fight Club of CTFs so there will be no writeup! #IYKYK
 - **[Nov 7]** Started Splunk's [free training](https://education.splunk.com/Saba/Web_spf/NA10P2PRD105/guestapp/catalog/browse/categ000000000003041). I'm not busy enough lol. #CantStopWontStop
