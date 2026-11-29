@@ -37,3 +37,6 @@ Reading files, looking inside them, edit with nano, dabble in vim
 - scored 95%
 
 ### Users, Groups, and Permissions, Lessons 32-40
+**Worth Memorizing**
+`chmod` the symbolic way
+- 644, 755, 600, 750 (I'll leave you to research!)
