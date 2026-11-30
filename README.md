@@ -4,7 +4,7 @@ A running log of what I'm doing in cybersecurity: CTFs, labs, research,
 writeups, and whatever else I'm digging into.
 
 ## About
-I'm Brie, working on securing my first cybersecurity role. This repo is to help me keep what I'm doing straight and to give others ideas on how they can format their porfolios. 
+I'm Brie, working on securing my first cybersecurity role. This repo is to help me keep what I'm doing straight and to give others ideas on how they can format their porfolios. There are so many ways to do it, and this is just one. If you're new though, please consider keeping track of your adventures somewhere. You'll be so glad you did! 
 
 More about me and what I'm looking for in my [OpenToWork](https://lnkd.in/p/gjm6Qnj2) LinkedIn Post. Follow me and let's connect! 
 
