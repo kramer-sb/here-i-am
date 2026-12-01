@@ -40,3 +40,4 @@ Reading files, looking inside them, edit with nano, dabble in vim
 **Worth Memorizing**
 `chmod` the symbolic way
 - 644, 755, 600, 750 (I'll leave it to you to research!)
+- setgid, umask, sticky bit
