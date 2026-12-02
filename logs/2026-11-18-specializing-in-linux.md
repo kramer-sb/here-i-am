@@ -37,7 +37,14 @@ Reading files, looking inside them, edit with nano, dabble in vim
 - scored 95%
 
 ### Users, Groups, and Permissions, Lessons 32-40
+7 sections, a video wrap-up, and a quiz. Robust!
+
 **Worth Memorizing**
-`chmod` the symbolic way
-- 644, 755, 600, 750 (I'll leave it to you to research!)
-- setgid, umask, sticky bit
+`chmod` the symbolic way: `644`, `755`, `600`, `750` (I'll leave it to you to research!)
+
+**Other items**
+- `setgid`, `umask`, and the sticky bit
+- Access Control List: `setfacl`, `getfacl`, and +
+- `chmod 777`: it's a trap!
+- `sudo`, `su` and `sudo visudo`
+
