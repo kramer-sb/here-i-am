@@ -48,5 +48,6 @@ Reading files, looking inside them, edit with nano, dabble in vim
 - `chmod 777`: it's a trap!
 - `sudo`, `su` and `sudo visudo`
 
-**Quiz**
+**Quiz, 20 questions, Lesson 40**
+- scored 100%
 
