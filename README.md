@@ -19,6 +19,9 @@ More about me and what I'm looking for in my [OpenToWork](https://lnkd.in/p/gjm6
 
 Short entries live here inline. Longer writeups get their own file in [`/logs`](./logs) and are linked below. Anything that isn't tech-ish lives in [`/multitudes`](./multitudes/) (because we all contain them) and are linked as appropriate.
 
+**Dec 2026**
+- **[Dec 6]** I'm doing some research for a possible interview and had Claude create this little table when it suggested that I could create a reference table for learning new things. I think this is an incredible idea! [Ongoing](./logs/2026-12-06-control-mapping-cheat-sheet.md)
+
 **Nov 2026**
 - **[Nov 23]** New repo, [network-plus-notes](https://github.com/kramer-sb/network-plus-notes), with notes on Network+ prep.  
 - **[Nov 22]** New repo, [tcm-soc](https://github.com/kramer-sb/tcm-soc), where I'll add notes as I go through the TCM SOC 101 course again. It's rather slim now, but I will add to it daily if I can. This repo will hold SOC 202 notes as well, which I'll get around to in good time. 
