@@ -20,7 +20,7 @@ More about me and what I'm looking for in my [OpenToWork](https://lnkd.in/p/gjm6
 Short entries live here inline. Longer writeups get their own file in [`/logs`](./logs) and are linked below. Anything that isn't tech-ish lives in [`/multitudes`](./multitudes/) (because we all contain them) and are linked as appropriate.
 
 **Dec 2026**
-- **[Dec 15]** Finished [OpSec - Privacy for Security Professionals]([https://learn.justhacking.com/courses/79c56405-5f89-4533-a46c-f8de37300749]) with Just Hacking Training. Course is free until December 31. Highly recommend!
+- **[Dec 15]** Finished [OpSec - Privacy for Security Professionals](https://learn.justhacking.com/courses/79c56405-5f89-4533-a46c-f8de37300749) with Just Hacking Training. Course is free until December 31. Highly recommend!
 - **[Dec 6]** I'm doing some research for a possible interview and had Claude create this little table when it suggested that I could create a reference table for learning new things. I think this is an incredible idea! [Ongoing](./logs/2026-12-06-control-mapping-cheat-sheet.md)
 
 **Nov 2026**
