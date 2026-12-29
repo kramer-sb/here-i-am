@@ -20,6 +20,7 @@ More about me and what I'm looking for in my [OpenToWork](https://lnkd.in/p/gjm6
 Short entries live here inline. Longer writeups get their own file in [`/logs`](./logs) and are linked below. Anything that isn't tech-ish lives in [`/multitudes`](./multitudes/) (because we all contain them) and are linked as appropriate.
 
 **Dec 2026**
+- **[Dec 29]** Applied to [Women in Big Data DataCamp Donates 2027](https://www.womeninbigdata.org/training/) yesterday and was accepted, and today I finished my first course, Intro to AI for Work. Excellent intro course. Applications open through January 11! Access to entirely too many courses, skills, and resources to name. Grateful for the opportunities that continue to find me.   
 - **[Dec 26]** Finished W4 of HackRange Mentorship. This is an outstanding course.  
 - **[Dec 19]** Just found out I won a 3-month SkillBit Labs Pro subscription! This was through their [Discord](https://discord.gg/GmZPeRz6f), so definitely check it out if you're interested in learning through labs and CTFs. They have giveaways periodically.  
 - **[Dec 15]** Finished [OpSec - Privacy for Security Professionals](https://learn.justhacking.com/courses/79c56405-5f89-4533-a46c-f8de37300749) with Just Hacking Training. Course is free until December 31. Highly recommend!
