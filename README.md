@@ -20,6 +20,8 @@ More about me and what I'm looking for in my [OpenToWork](https://lnkd.in/p/gjm6
 Short entries live here inline. Longer writeups get their own file in [`/logs`](./logs) and are linked below. Anything that isn't tech-ish lives in [`/multitudes`](./multitudes/) (because we all contain them) and are linked as appropriate.
 
 **Dec 2026**
+- **[Dec 31]** Finished _Introduction to SQL_ with DataCamp, the second section of [PowerShell 100: Fundamentals](https://tcm-sec.com/academy/powershell-100-fundamentals/), and got started on W5 of the HackRange Mentorship. 
+- **[Dec 30]** Finished _Understanding Machine Learning_ with DataCamp.
 - **[Dec 29]** Applied to [Women in Big Data DataCamp Donates 2027](https://www.womeninbigdata.org/training/) yesterday and was accepted, and today I finished my first course, Intro to AI for Work. Excellent intro course. Applications open through January 11! Access to entirely too many courses, skills, and resources to name. Grateful for the opportunities that continue to find me. 
 - **[Dec 28]** Finished the first section of [PowerShell 100: Fundamentals](https://tcm-sec.com/academy/powershell-100-fundamentals/). This is just one of several TCM Security's free courses. The lab is run locally and keeps track of progress. Incredible course!   
 - **[Dec 26]** Finished W4 of HackRange Mentorship. This is an outstanding course.  
