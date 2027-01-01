@@ -21,7 +21,7 @@ Short entries live here inline. Longer writeups get their own file in [`/logs`](
 Previous years: [2026](./2026.md)
 
 **Jan 2027**
-- **[Jan 01]** Working on _Intermediate SQL_ with DataCamp.
+- **[Jan 01]** Working on _Intermediate SQL_ with DataCamp. Installed Postgres in my [home lab](https://github.com/kramer-sb/proxmox-homelab/blob/main/installation-notes/27-installing-postgresql.md). 
 <!--
 Add new entries at the top of the current month. Start a new month heading (## Mon YYYY) as needed. For short entries, just write the date and a sentence or two. For longer ones, link to a file in /logs /multitudes using the template.
 -->
