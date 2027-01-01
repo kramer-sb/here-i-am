@@ -8,7 +8,7 @@ I'm Brie, working on securing my first cybersecurity role. This repo is to help 
 
 More about me and what I'm looking for in my [OpenToWork](https://lnkd.in/p/gjm6Qnj2) LinkedIn Post. Follow me and let's connect! 
 
-[LinkedIn](https://www.linkedin.com/in/brie-kramer/) | [Credly](https://www.credly.com/users/sabrina-kramer)
+[LinkedIn](https://www.linkedin.com/in/brie-kramer/) | [Credly](https://www.credly.com/users/sabrina-kramer) | [My Website](https://briekramer.dev/)
 
 ## Skills / Tools I'm Working With Q1 2027
 
@@ -21,12 +21,9 @@ Short entries live here inline. Longer writeups get their own file in [`/logs`](
 Previous years: [2026](./2026.md)
 
 **Jan 2027**
-
+- **[Jan 01]** Working on _Intermediate SQL_ with DataCamp.
 <!--
-Add new entries at the top of the current month. Start a new month
-heading (## Mon YYYY) as needed. For short entries, just write the
-date and a sentence or two. For longer ones, link to a file in /logs
-/multitudes using the template.
+Add new entries at the top of the current month. Start a new month heading (## Mon YYYY) as needed. For short entries, just write the date and a sentence or two. For longer ones, link to a file in /logs /multitudes using the template.
 -->
 
 ## Certifications & Learning
